@@ -1,0 +1,7 @@
+build/
+package/
+.claude/
+*.ps1
+*.user
+*.suo
+.vs/
